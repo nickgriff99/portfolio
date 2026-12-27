@@ -1,4 +1,4 @@
-# Nicholas Griffiths — Portfolio
+# Nicholas Griffiths Portfolio
 
 Personal portfolio site. Live at [nickhgriffiths.com](https://nickhgriffiths.com/).
 
